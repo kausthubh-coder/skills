@@ -279,6 +279,15 @@
       ],
       "commit": "92e38e2",
       "upstreamHash": "0b039bc755d387a5"
+    },
+    "reverse-engineer-anything": {
+      "repo": "morluto/rea",
+      "path": "skills/reverse-engineer-anything",
+      "license": "MIT (morluto)",
+      "note": "Copied from the rea-agents 6.5.0 npm package, not upstream main. Keep it at the version of the rea MCP server installed on both machines (`npm i -g rea-agents@<version>`); update the skill and both installs together.",
+      "changes": [],
+      "commit": "rea-agents@6.5.0",
+      "upstreamHash": "837b682149cdfe6b"
     }
   },
   "parked": {

@@ -70,5 +70,5 @@ Links are junctions on Windows (no admin needed). The script never overwrites an
 
 ## Notes
 
-- `LICENSE` (MIT) covers my own skills. Copied skills keep their upstream license, listed in `sources.json`: pstack, Matt Pocock and tstack are MIT (notices in `licenses/`); `before-and-after` is PolyForm Shield.
+- `LICENSE` (MIT) covers my own skills. Copied skills keep their upstream license, listed in `sources.json`: pstack, Matt Pocock, tstack and REA are MIT (notices in `licenses/`); `before-and-after` is PolyForm Shield.
 - This folder is in OneDrive. If agents ever can't read a skill, mark the folder "Always keep on this device".
