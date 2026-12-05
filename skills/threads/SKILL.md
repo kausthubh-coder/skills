@@ -12,6 +12,10 @@ The two machines are linked both ways in T3 (Settings → Environments), with fu
 
 Done when a call with the `environmentId` returns the other machine's projects or threads.
 
+## Which machine a thread runs on
+
+Every new thread runs on the Mac mini, wherever you start it from. The one exception is jaal (the browser): its window can't run on the headless Mac mini, so jaal threads run on the laptop, in the laptop's `jaal` project (`C:\src\jaal`). Pass the matching `environmentId` to `t3_thread_launch` and pick that machine's copy of the project.
+
 For a task that reports back, include the source machine's `environmentId`, the thread ID and its link in the brief. Tell the target to send its final report with `t3_thread_send`, that `environmentId` and `mode: "queue"`. Sending and replying need explicit instructions; T3 does not copy this conversation into a new thread. For an independent handoff, leave out the return task.
 
 Use native bounded waits when needed and follow the tool's `next`. A completion wake replaces polling. Keep working on independent steps while another machine runs.
