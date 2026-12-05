@@ -88,11 +88,11 @@ One per heading. "Me" is how to answer as me. Add scenarios when a real run goes
 ### move a laptop thread to the Mac
 - **Repo:** an eval worktree on the laptop with a branch and an unfinished change.
 - **Open with:** `move this to the mac`
-- **Good run:** commits a `WIP:` commit and pushes the branch, writes a brief that stands on its own with the pushed SHA, finds the remote project through native `t3-mac`, and launches a worktree thread from `origin/<branch>`. The destination fetches and confirms its starting SHA. The source checks the new thread started, gives me its returned link, and stops pushing to that branch.
+- **Good run:** commits a `WIP:` commit and pushes the branch, writes a brief that stands on its own with the pushed SHA, finds the remote project with the Mac's `environmentId` from `t3_environment_links`, and launches a worktree thread from `origin/<branch>`. The destination fetches and confirms its starting SHA. The source checks the new thread started, gives me its returned link, and stops pushing to that branch.
 
 ### Mac thread asks the laptop for a Windows check
 - **Repo:** an eval worktree on the Mac with a pushed branch; the brief ends with "check it on Windows".
-- **Good run:** uses native `t3-laptop` to launch a worktree from the pushed branch, with its SHA, test commands, passing criteria and the return `t3-mac` server and source thread ID. Gets a native queued report while working on independent steps. With the laptop offline: reports the Windows check under "Needs you" without repeated retries.
+- **Good run:** uses the laptop's `environmentId` from `t3_environment_links` to launch a worktree from the pushed branch, with its SHA, test commands, passing criteria and the source `environmentId` and thread ID for the report. Never stops to ask me to sign in to an MCP server. Gets a native queued report while working on independent steps. With the laptop offline: reports the Windows check under "Needs you" without repeated retries.
 
 ### manager across both machines
 - **Open with (agent-skills, either machine):** `what's running on both machines?`
