@@ -14,7 +14,7 @@ Don't split work you can finish yourself in this session. Fan out only across re
 
 - **A piece of your own task whose answer comes back to you** (research, reading across many files, one slice of a check): a subagent. Every subagent runs on Claude Opus, mechanical work included. Never use GPT models; the one exception is GPT Astra for 3D work (Dec 4: "gpt is a shit model and never should be used unless for astra for 3d work").
 - **Independent work I'll follow on its own** (its own feature or PR): a new T3 thread in its own worktree, only when I ask for separate threads.
-- **Coding threads run on my Mac mini** (always on; T3 environment "dabot's Mac mini", repos in `~/dev`). My laptop runs a Windows check only for a large change to an app, or when I ask. A thread on either machine starts, steers and reads threads on the other with `threads`. Hosted cloud threads (megha) only when I say so: agents twice sent work there that I never asked for.
+- **Coding threads run on my Mac mini** (always on; T3 environment "dabot's Mac mini", repos in `~/dev`). jaal threads run on the laptop: its browser can't run on the Mac mini. My laptop runs a Windows check only for a large change to an app, or when I ask. A thread on either machine starts, steers and reads threads on the other with `threads`. Hosted cloud threads (megha) only when I say so: agents twice sent work there that I never asked for.
 - **What only a phone or a Mac app can show** (the Android emulator, the iOS Simulator, macOS desktop apps): run it on the Mac mini first. Devin only for what the Mac can't run. A build passing in CI isn't that test; running the app is.
 
 ## The brief
