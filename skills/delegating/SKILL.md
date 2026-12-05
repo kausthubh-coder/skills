@@ -12,7 +12,7 @@ Don't split work you can finish yourself in this session. Fan out only across re
 
 ## Pick who does it
 
-- **A piece of your own task whose answer comes back to you** (research, reading across many files, one slice of a check): a subagent. Mechanical work with no taste in it (moves, renames, bulk edits, conversions) goes to a GPT subagent through T3 `delegate_task`, which saves my Claude usage. Judgment (design, grading, anything I'll read) stays on Claude.
+- **A piece of your own task whose answer comes back to you** (research, reading across many files, one slice of a check): a subagent. Every subagent runs on Claude Opus, mechanical work included. Never use GPT models; the one exception is GPT Astra for 3D work (Dec 4: "gpt is a shit model and never should be used unless for astra for 3d work").
 - **Independent work I'll follow on its own** (its own feature or PR): a new T3 thread in its own worktree, only when I ask for separate threads.
 - **Coding threads run on my Mac mini** (always on; T3 environment "dabot's Mac mini", repos in `~/dev`). My laptop runs a Windows check only for a large change to an app, or when I ask. A thread on either machine starts, steers and reads threads on the other with `threads`. Hosted cloud threads (megha) only when I say so: agents twice sent work there that I never asked for.
 - **What only a phone or a Mac app can show** (the Android emulator, the iOS Simulator, macOS desktop apps): run it on the Mac mini first. Devin only for what the Mac can't run. A build passing in CI isn't that test; running the app is.
@@ -38,7 +38,7 @@ If you're writing the same instruction into a second brief, it belongs in the ru
 - If it's quiet longer than the job should take, check it's alive (its process, its last message) instead of waiting longer. Check through what it leaves behind (pushed commits, the PR, `t3_thread_read`, `task_status`); don't message a working agent just to ask how it's going.
 - Work on another machine is pushed after every unit worth keeping; say so in the first brief, not after the first loss. Commits that exist only on one machine are lost if it dies.
 - Every thread, dev server and agent browser on the Mac mini shares its 16 GB. If it's slow, run `memory_pressure` there before starting more.
-- My laptop and the Mac mini share one Claude account. A big fan-out stalls every thread at the usage limit: on Oct 22, six max-effort agents in fast mode took a session from 20% to 100% in 16 minutes. Prefer GPT subagents, and use fast mode only when I ask. Don't save usage by lowering effort: a Claude thread or subagent doing design or judgment runs at my default (high). On Oct 24 a manager launched a mockup thread at medium, and I called its designs bad.
+- My laptop and the Mac mini share one Claude account. A big fan-out stalls every thread at the usage limit: on Oct 22, six max-effort agents in fast mode took a session from 20% to 100% in 16 minutes. Run fewer agents at once instead, and use fast mode only when I ask. If Claude usage runs out, wait for the reset; don't fall back to GPT. Don't save usage by lowering effort: a Claude thread or subagent doing design or judgment runs at my default (high). On Oct 24 a manager launched a mockup thread at medium, and I called its designs bad.
 
 ## When it finishes
 
