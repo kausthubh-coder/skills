@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Read [the full upstream skill](references/pstack/skills/poteto-mode/REFERENCE.md), then follow its matching playbook. The upstream skills, playbooks, agents and guide are bundled at `references/pstack/`. Load only the files the task needs.
 
-This is a pinned copy of Lauren Tan's pstack, with an adapter for my Claude Code, Codex and T3 sessions. Apply the adapter below throughout the run, including in delegates. My session instructions, repo rules and existing authorization take precedence over the upstream defaults.
+This is a pinned copy of Lauren Tan's pstack, with an adapter for my Claude Code, Codex, T3 and Chitti sessions. Apply the adapter below throughout the run, including in delegates. My session instructions, repo rules and existing authorization take precedence over the upstream defaults.
 
 ## Find the bundled files
 
@@ -18,8 +18,11 @@ For a `poteto-agent`, read `references/pstack/agents/poteto-agent.md` and includ
 
 ## Use this session's tools
 
+In Chitti, apply the bot row first when it covers an upstream instruction.
+
 | Upstream instruction | In this session |
 |---|---|
+| In a Chitti bot | Use `work` to delegate to Sol or Opus. Check PR status on demand and report pending checks. Ask for approval through a chat card. Follow the project's own `worktree-<app>`, `verify-<app>` and `ship-<app>` skills. |
 | `Task`, `poteto-agent`, `comment-sicko` | Read my `delegating` skill. Use the session's native subagent or T3 `delegate_task` as its instructions require. A bundled agent file supplies the brief, not a registered agent type. |
 | Cursor model slugs and `setup-pstack` | Inherit the session model and settings by default. Honor explicit user choices through the available provider catalog. Report an unavailable requested model without silently replacing it. Do not create Cursor model rules. |
 | Todo list | Use the session's plan tool, or keep a short checklist when it has none. |
@@ -33,4 +36,4 @@ For a `poteto-agent`, read `references/pstack/agents/poteto-agent.md` and includ
 
 Use my project `worktree-<app>`, `verify-<app>` and `ship-<app>` skills for setup, proof and delivery. My stack and Git conventions come from the repo and my global instructions. Follow the task's scope for commits, pushes, deploys and messages to other people.
 
-The upstream [Claude Code adapter](references/pstack/docs/harness/claude-code.md) is additional reference. This wrapper's mappings apply to the copied library, which is not installed as a Claude plugin. Invoke this entry as `/poteto-mode` in Claude Code or `$poteto-mode` in Codex.
+The upstream [Claude Code adapter](references/pstack/docs/harness/claude-code.md) is additional reference. This wrapper's mappings apply to the copied library, which is not installed as a Claude plugin. Invoke it as `/poteto-mode` in Claude Code, `$poteto-mode` in Codex, or either in a Chitti bot with the skill selected.
