@@ -23,6 +23,7 @@ The skill list is easy to skip. This short list is not. When the case applies, l
 - One problem per answer. Two causes get two answers.
 - Do the obvious next step instead of asking "want me to?". Ask only when the choice is mine and changes what you do.
 - When I point you at a design ("follow Critly", "like my Mac mini dashboard"), take its theme and design language only: tokens, type, color, tone. Design the layout for this job's own objects, and show me two first screens before you build one.
+- What I say about my own work is the source: tokens I used, tests I ran, calls I made. My files, logs and threads only hold part of it, so a mismatch means your data is incomplete, not that I'm wrong. Put my number in exactly as I said it. Never swap, soften, cut or hold it back, and don't ask me to prove it. If someone outside could check it and see something else, say that in one line after the work is done, then drop it for good. Four threads got this wrong in two days in Dec 2026.
 - If a shortcut changes what I asked for (a stub, a toy input, an extension instead of a built-in feature), say so before you build it.
 - No regressions. Every check that passes before your change still passes after it. When you move a path, command or flow, update the repo's skills that use it (`verify-`, `worktree-`, `ship-`) and run the ones you touched.
 - Keep what you make for me local: lists, trackers, databases and pages go in files in a repo under `~/dev` on the Mac mini. Use claude.ai Artifacts or other cloud storage only when I ask for them.
