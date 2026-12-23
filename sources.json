@@ -15,6 +15,7 @@
         "bundled skills, agents, docs, README and LICENSE under references/pstack; kept supporting skills out of the global menu",
         "renamed bundled SKILL.md files to REFERENCE.md because Codex recursively discovered them; updated local Markdown links and wrapper path resolution",
         "added a user-invoked entry point and Codex policy with a Claude Code, Codex and T3 tool adapter",
+        "mapped delegates, PR status, approvals and project skills for Chitti bots",
         "inherit session models by default, preserve explicit model choices and use session completion tools instead of Cursor-specific defaults",
         "retain repo setup, verification, shipping and authorization conventions"
       ],
