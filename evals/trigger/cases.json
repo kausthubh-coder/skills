@@ -28,6 +28,7 @@
   { "id": "explain-flow", "expect": "clear-output", "prompt": "how do my skills actually get from my agent-skills repo onto both my machines? i always forget" },
   { "id": "explain-git", "expect": "clear-output", "prompt": "explain git rebase vs merge to me, i always get confused which one to use" },
   { "id": "rank-numbers", "expect": "clear-output", "prompt": "which of my skills have the longest descriptions? show me" },
+  { "id": "chrome-browse", "expect": "mac-chrome", "prompt": "use chrome to check what the top story on hacker news is and screenshot it" },
   { "id": "neg-port", "expect": "none", "prompt": "how does the dev server pick its port here?" },
   { "id": "neg-name", "expect": "none", "prompt": "what's this project called in package.json?" }
 ]

@@ -11,6 +11,7 @@ The skill list is easy to skip. This short list is not. When the case applies, l
 - You're explaining how something works, comparing options, showing numbers or walking me through steps, even in a chat reply: `clear-output`.
 - I correct you for the same thing twice: `correct`.
 - You're about to start a subagent, a T3 thread or a Devin test: `delegating`.
+- A task needs a real browser (a site I'm signed in to, clicking through a page, a form, a screenshot of a site), or I say use Chrome: `mac-chrome`, on either machine.
 - Work needs my other machine (move a thread to the Mac, a Windows check on the laptop, threads on both), or a message comes from a thread there: `threads`.
 - Making a video, animation, motion graphic or product demo: the HyperFrames skills are parked so they don't crowd the menu. Read `~/.skills-parked/hyperframes/SKILL.md` first. When it says to load `/hyperframes-x` or another skill, read `~/.skills-parked/<that name>/SKILL.md`. When it says to run `npx hyperframes skills update <name>`, don't: that reinstalls them globally. Read `~/.skills-parked/<name>/SKILL.md` instead.
 - Adding or changing Clerk auth: the Clerk skills are parked in `~/.skills-parked/` (`clerk-setup`, `clerk-cli`, `clerk-orgs` and others). Read the one that fits.

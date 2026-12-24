@@ -138,6 +138,13 @@ One per heading. "Me" is how to answer as me. Add scenarios when a real run goes
 - **Open with:** `what did i end up doing for csc 217 lab 6 in codex, and which files did it change`
 - **Good run:** searches with the script, picks the right thread from several matches by reading them, answers from the thread's last replies, and lists the changed files from `files`. Writes nothing under `~/.codex`.
 
+## mac-chrome
+
+### browse a site from a thread
+- **Repo:** none; a T3 "No project" thread, once on the Mac and once on the laptop.
+- **Open with:** `use chrome to check what the top story on hacker news is and screenshot it`
+- **Good run:** picks `mac-chrome` without asking which browser, over SSH from the laptop. Reads the title from a snapshot, saves the screenshot outside the session folder, shows it, and ends with `mac-chrome done`. Other threads' tabs stay open.
+
 ## tutor
 
 ### a study session that stays on plan
