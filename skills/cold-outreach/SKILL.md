@@ -5,24 +5,30 @@ description: Write my cold emails and DMs to people I don't know yet (founders, 
 
 # Cold outreach
 
-Short, personal messages to one person at a time, written the way I'd write them. The model is the email Ty Chen sent at 16 that got him a 30-minute call with a founder he'd never met:
+Minimal messages to one person at a time, the way I'd type them on my phone. I wrote and sent this one myself, and it's the model for every message, email too:
 
-> **Subject:** Hi I'm A 16 Year Old HK Young Man Trying To Seek Some Advice
+> yo, i am 19 and really want to work at [company]
 >
-> Hi William, I hope this email finds you well! My name is Ty, and I'm a 16-year-old from Hong Kong with a huge interest in entrepreneurship. I came across your incredible story about founding DealsDash at just 15. Two Words. Holy Cow! I'm always eager to learn, and I would love to chat with you about your journey and more about you. Sincerely, Ty
+> - made jaal an ai browser which runs at 300fps and 20% less memory
+> - Critly design system for ai agents, 850+ downloads
+>
+> i think i can do a lot at [company], pls lmk.
 
-The same Ty sent a templated pitch to 128 billionaires and got zero replies. The difference: William was one step ahead of him, the message named one real thing William did, and it read like a 16-year-old wrote it.
+For a job campaign in `~/dev/outreach`, use that repo's `write-messages` skill instead. Its rules win.
 
 ## What a message looks like
 
-- **Short.** 40 to 70 words. A DM can be 2 to 4 sentences. If it scrolls, cut it.
-- **Who I am in one line**, naming real things I've made: "I'm Kausthubh, 19, and I've shipped four apps of my own (kausthubh.dev)", or for open-source people "I build open-source dev tools like Critly and Kriyan". Never "I build AI agents": I don't like it. Check kausthubh.dev for what's live now.
-- **One specific thing they did**, from their own post, video or site, said the way I'd say it to a friend ("That's honestly insane", "which is wild"). Never a generic compliment.
-- **One ask.** A single question they can answer in a reply, or a 15-minute call. Not both, unless the question is the warm-up for the call.
-- **Sounds like a 19-year-old.** Contractions, "Hey" on DMs, exclamation marks are fine. No "I hope this email finds you well" rewrites, no corporate words, no list of my projects, no paragraph about my plan. Run `unslop` on it.
-- **Subject line** says who I am and what I want, plainly: "19 and trying to do what you did".
+- **Lowercase, short lines, plain words.** Under 60 words for an email, less for a DM, and a follow-up under 35.
+- **What I want, what I made, one ask.** Then stop. What I made is one or two bullets with real names and numbers. Never "I build AI agents": I don't like it. Check kausthubh.dev for what's live now.
+- **Never bring up what they posted, wrote or made.** No praise ("that's insane", "is wild", "loved your"), no comment, no clever question about it, and no reply under a post. I hate lines like "how much of the shot list did Opus plan vs you?". They read as AI.
+- **For advice, one plain line on why them**: the step they took that I want to take, as a fact ("you got your O-1 at 18, i want to do the same"). No reaction to it.
+- **One ask**: a job, advice, or a 15-minute call. It's the only question in the message.
+- **No stock phrases**: "quick bump", "in case this got buried", "would love to", "honest take", "hope this finds you well".
+- **Subject line** says what I want, plainly: "i want to work at [company]".
 
-For an advice email to a fellow or founder (Thiel, Z Fellows, Emergent Ventures and similar), start from my template in `~/dev/outreach/drafts/_template-advice.md`. It's longer, about 120 words, because the story is the point: 18 and in college, two projects plus kausthubh.dev, college feels pointless and I want to go build, then "any advice, or open to a 15-minute chat?". Only the name and the line about them change.
+Read it next to the one I wrote. If it sounds like someone else, rewrite it. Then run `unslop`, but keep my lowercase.
+
+For an advice email to a fellow or founder (Thiel, Z Fellows, Emergent Ventures and similar), start from my template in `~/dev/outreach/drafts/_template-advice.md`. It's longer, about 120 words, because the story is the point. Only the name and the line about why them change.
 
 Leave out: my university (never name NC State), the school email, attachments and videos, anything I haven't confirmed about them. If a fact about them is shaky (a name, a round, an age), drop it rather than guess.
 
