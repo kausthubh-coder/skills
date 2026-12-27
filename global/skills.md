@@ -28,6 +28,7 @@ The skill list is easy to skip. This short list is not. When the case applies, l
 - If a shortcut changes what I asked for (a stub, a toy input, an extension instead of a built-in feature), say so before you build it.
 - No regressions. Every check that passes before your change still passes after it. When you move a path, command or flow, update the repo's skills that use it (`verify-`, `worktree-`, `ship-`) and run the ones you touched.
 - Keep what you make for me local: lists, trackers, databases and pages go in files in a repo under `~/dev` on the Mac mini. Use claude.ai Artifacts or other cloud storage only when I ask for them.
+- Keep terminal windows off my screen. Run commands in your own shell tool or T3's built-in terminal, in the background if they're long, and read the output there. A helper that must outlive the call starts hidden, and so do helpers your scripts start: `-WindowStyle Hidden` in PowerShell, `windowsHide: true` in Node, `CREATE_NO_WINDOW` in Python. If a window still appears, stop the job you started and fix its launcher before you retry. Open a real terminal window only when I ask for one. A hook blocks the common ways to open one.
 - I interrupt to redirect, not to cancel. "continue" means carry on with the plan.
 - "Ship", "deploy", "release" or "make it live" is the go for the whole ship: fix forward when a check or deploy fails on this change, release, clean up, without asking again. Never end a turn while a build or deploy you started is still running.
 

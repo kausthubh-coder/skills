@@ -136,6 +136,8 @@ const isOurs = (h) => typeof h?.command === "string" && h.command.replace(/\\/g,
 // Claude Code: only shell calls. Codex: every call, since its shell tool names differ by surface.
 for (const { file, matcher } of [
   { file: path.join(home, ".claude", "settings.json"), matcher: "Bash|PowerShell" },
+  // My second Claude Code profile. Its CLAUDE.md imports the first one's, but settings.json is its own.
+  { file: path.join(home, ".claude-2", "settings.json"), matcher: "Bash|PowerShell" },
   { file: path.join(home, ".codex", "hooks.json"), matcher: undefined },
 ]) {
   if (!fs.existsSync(path.dirname(file))) continue;

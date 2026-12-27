@@ -26,8 +26,8 @@ A thread opened in this repo acts as the library's manager: `AGENTS.md` says how
 | `evals/scenarios.md` | Scenarios for testing skills in real threads |
 | `sources.json` | Where each copied skill came from, its license, upstream commit, and what I changed. `local` lists my own repos whose skills are linked from their checkout |
 | `CATALOG.md` | Every skill I looked at from pstack, Matt Pocock, Ras Mic, T3 Code and tstack, with a verdict |
-| `global/hooks/` | PreToolUse hooks for every agent. `search-guard.mjs` blocks `grep -r`, which read 200k untracked files in critly (`reports/2026-10-21-tool-timing.html`) |
-| `scripts/link.mjs` | Links `skills/*` and each `local` repo's skills into each agent's global folder, and installs `global/hooks/` into `~/.claude/settings.json` and `~/.codex/hooks.json` |
+| `global/hooks/` | PreToolUse hooks for every agent. `search-guard.mjs` blocks `grep -r`, which read 200k untracked files in critly (`reports/2026-10-21-tool-timing.html`). `terminal-guard.mjs` blocks commands that open a terminal window on my screen |
+| `scripts/link.mjs` | Links `skills/*` and each `local` repo's skills into each agent's global folder, and installs `global/hooks/` into `~/.claude/settings.json`, `~/.claude-2/settings.json` and `~/.codex/hooks.json` |
 | `scripts/sync.mjs` | Pulls this repo and Critly and relinks if they moved. Runs every 5 minutes on the laptop (Task Scheduler "Skills sync", installed by `scripts/sync-task.ps1`) and on the Mac mini (LaunchAgent `box.skills-sync`), so a pushed edit is live on both |
 | `scripts/upstream.mjs` | Checks upstream repos for changes to adopted skills |
 | `scripts/park.mjs` | Copies the vendor skills under `parked` in `sources.json` (Convex, Vercel, Cloudflare) into `~/.skills-parked/`, where no agent lists them; `global/skills.md` routes to them |

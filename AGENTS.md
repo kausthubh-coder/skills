@@ -26,7 +26,7 @@ This repo is my personal skill library: global skills linked into Claude Code an
 | `skills/create-project-flows/` | Writes a project's `worktree-<app>` and `ship-<app>` skills |
 | `skills/threads/` | Native T3 remote MCP setup and thread handoffs between the laptop and Mac mini |
 | `global/skills.md` | The "load this skill when…" block, plus where my code lives, that `link.mjs` writes into my global CLAUDE.md and Codex AGENTS.md |
-| `global/hooks/` | PreToolUse hooks `link.mjs` installs into Claude Code and Codex settings. `search-guard.mjs` blocks `grep -r`; `--test` runs its cases |
+| `global/hooks/` | PreToolUse hooks `link.mjs` installs into Claude Code and Codex settings. `search-guard.mjs` blocks `grep -r`, `terminal-guard.mjs` blocks opening a terminal window; `--test` runs a hook's cases |
 | `evals/trigger/` | Trigger tests: does an agent pick the right skill on its own? |
 | `dashboard/` | The skills dashboard and its collector; read `dashboard/AGENTS.md` before changing it |
 | `.agents/skills/audit-skills/` | An audit of my threads, run only when I type `/audit-skills` (the schedule was stopped 2026-11-04) |
